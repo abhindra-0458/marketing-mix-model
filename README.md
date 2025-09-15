@@ -5,7 +5,7 @@
 
 A comprehensive **Marketing Mix Modeling** implementation with **causal mediation analysis** to measure channel effectiveness, optimize budget allocation, and quantify revenue attribution across digital marketing channels.
 
-Project Link: [https://github.com/yourusername/marketing-mix-model](https://github.com/yourusername/marketing-mix-model)
+Project Link: [Link](https://github.com/abhindra-0458/marketing-mix-model)
 
 ## 🎯 Overview
 
@@ -49,7 +49,7 @@ scipy >= 1.7.0
 
 1. **Clone the repository**
 ```
-git clone https://github.com/yourusername/marketing-mix-model.git
+git clone https://github.com/abhindra-0458/marketing-mix-model
 cd marketing-mix-model
 ```
 

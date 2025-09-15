@@ -1,0 +1,55 @@
+{
+  "model_performance": {
+    "best_model": "gradient_boost",
+    "test_r2": 0.9756996359060318,
+    "train_r2": 0.9999990452813265,
+    "test_mae": 0.2868833950405218,
+    "overfitting_check": 0.024299409375294734
+  },
+  "elasticities": {
+    "facebook_spend": -0.019563360942722645,
+    "google_spend": 0.0,
+    "tiktok_spend": 9.125045357394957e-05,
+    "instagram_spend": 0.07221266788515311,
+    "snapchat_spend": 0.0
+  },
+  "price_elasticity": -11.556620896899648,
+  "roi_analysis": {
+    "facebook_spend": {
+      "roi": 0.02849626999792875,
+      "incremental_revenue": 3178.6839730788574,
+      "total_spend": 111547.37
+    },
+    "google_spend": {
+      "roi": 0.11678560242456285,
+      "incremental_revenue": 3730.30615198815,
+      "total_spend": 31941.489999999998
+    },
+    "tiktok_spend": {
+      "roi": 0.0026554499813030755,
+      "incremental_revenue": 63.734065754750816,
+      "total_spend": 24001.23
+    },
+    "instagram_spend": {
+      "roi": 48.93233769735473,
+      "incremental_revenue": 973398.7607290535,
+      "total_spend": 19892.750000000004
+    },
+    "snapchat_spend": {
+      "roi": -0.007275600549977414,
+      "incremental_revenue": -106.76681885472055,
+      "total_spend": 14674.64
+    }
+  },
+  "mediation_analysis": {
+    "best_stage1_model": "random_forest",
+    "stage1_r2": -0.3368172809596086,
+    "evidence_strength": "Weak"
+  },
+  "key_insights": {
+    "dominant_channel": "instagram_spend",
+    "best_roi": 48.93233769735473,
+    "price_sensitivity": "High",
+    "model_stability": "High"
+  }
+}
